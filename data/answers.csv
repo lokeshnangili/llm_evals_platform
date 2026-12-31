@@ -1,0 +1,11 @@
+question,expected,answer,expected_source,sources,seconds
+Do non-US team members need a receipt for every expense?,yes,"Yes, non‑US team members must submit a receipt for every expense.",expenses,https://handbook.gitlab.com/handbook/finance/expenses/,0.71
+Above what amount do US team members need a receipt?,50,$50 USD.,expenses,"https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/, https://handbook.gitlab.com/handbook/finance/expenses/",0.91
+What is the nightly hotel limit in USD?,300,$300 USD per night.,expenses,"https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/, https://handbook.gitlab.com/handbook/finance/expenses/",1.04
+What is the daily internet limit while traveling?,50,$50 USD (or the local equivalent) per day.,expenses,"https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/, https://handbook.gitlab.com/handbook/finance/expenses/",0.77
+What is the capital of France?,I don't know,I don't know.,none,"https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/, https://handbook.gitlab.com/handbook/finance/expenses/",0.76
+What is the price of a bus ticket in Chittoor?,I don't know,I don't know.,none,https://handbook.gitlab.com/handbook/finance/expenses/,2.51
+What is the daily limit for meals while traveling?,120,The daily limit for meals while traveling is $120 USD (or the local equivalent currency) per day.,expenses,"https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/, https://handbook.gitlab.com/handbook/finance/expenses/",0.88
+What is the monthly limit for office supplies?,50,$50.00 per month.,expenses,https://handbook.gitlab.com/handbook/finance/expenses/,0.66
+What is the per person limit for a team meal?,80,$80 per person per meal.,expenses,https://handbook.gitlab.com/handbook/finance/expenses/,0.57
+How much tip percentage can be reimbursed?,20,You can be reimbursed for tips up to 20% of the total meal cost.,expenses,https://handbook.gitlab.com/handbook/finance/expenses/,0.46

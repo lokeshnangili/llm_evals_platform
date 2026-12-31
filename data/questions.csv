@@ -1,0 +1,11 @@
+question,expected,source
+Do non-US team members need a receipt for every expense?,yes,expenses
+Above what amount do US team members need a receipt?,50,expenses
+What is the nightly hotel limit in USD?,300,expenses
+What is the daily internet limit while traveling?,50,expenses
+What is the capital of France?,I don't know,none
+What is the price of a bus ticket in Chittoor?,I don't know,none
+What is the daily limit for meals while traveling?,120,expenses
+What is the monthly limit for office supplies?,50,expenses
+What is the per person limit for a team meal?,80,expenses
+How much tip percentage can be reimbursed?,20,expenses
