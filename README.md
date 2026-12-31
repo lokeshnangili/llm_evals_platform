@@ -30,3 +30,5 @@ A GitHub Actions workflow in the
 [knowledge-assistant](https://github.com/lokeshnangili/knowledge-assistant)
 repository runs this platform against the app on each push. It rebuilds the
 document index, starts the API, scores the answers and fails below 90% accuracy.
+**Live dashboard:** YOUR_LINK
+(shows saved evaluation results)
