@@ -25,3 +25,8 @@ on port 8010.
 
 ## Limitations
 Small test set. The LLM judge can make mistakes.
+## Automated testing (CI)
+A GitHub Actions workflow in the
+[knowledge-assistant](https://github.com/lokeshnangili/knowledge-assistant)
+repository runs this platform against the app on each push. It rebuilds the
+document index, starts the API, scores the answers and fails below 90% accuracy.
